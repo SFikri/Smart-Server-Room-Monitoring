@@ -1,0 +1,39 @@
+# Personal backups
+Backups/
+
+# Legacy firmware containing hardcoded credentials
+/IotAppMiniProject.ino
+
+# Wi-Fi and MQTT credentials
+secrets.h
+**/secrets.h
+.env
+.env.*
+*.secret
+
+# Private keys and sensitive certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Packet captures (review before sharing)
+*.pcap
+*.pcapng
+
+# Build and editor files
+build/
+dist/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
